@@ -1,2 +1,0 @@
-Bucket Name: terraform-backend-bucket-chelsie
-Region: us-west-2

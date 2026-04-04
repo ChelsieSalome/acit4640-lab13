@@ -14,3 +14,5 @@
 - The lock file is present only after running `terraform apply` and before typing  **yes** to confirm. 
 - The **lock file** is no longer in the bucket after it is created because the goal is to prevent someone else from making changes to the configuration while the `terraform apply` command is being run. After it is completed, the lock is released.
 ![Lock File Screenshot](lock-file.png)
+- both files appear at the same time after running `terraform destroy` and before typing `yes` to confirm.
+![Lock File Screenshot](lock-file and state file.png)
